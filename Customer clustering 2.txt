@@ -1,0 +1,26 @@
+import pandas
+
+create data frame
+
+read file csv
+
+x = df.drop('CostomID')
+
+import MinMaxScaler from sklearn.preprocessing
+
+rescaling Income to 1 > 99
+
+creat 2 columns in x df named: 'Income' & 'Score'
+
+import dendrogram, linkage from scipy.cluster.hierarchy
+
+import matplotlib as plt
+
+import AgglomerativeClustering from sklearn.cluster to get labels_
+
+import numpy as np 
+
+for drawing points of the groups & centers & Numbers of the groups centers
+
+creat data frame just for one group (group 2 for example)
+
